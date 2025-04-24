@@ -6,6 +6,6 @@ In most cases, this pushgateway submits data to the Zabbix API using the [histor
 Note: This is very much a "work in progress" and is not considered production-ready. It has been tested, and is is good working condition, but I (Neon6105) am a subpar PHP developer and should not be trusted with critical systems :)  
   
 ## Supported Methods  
-[[CSV]]
-[[InfluxDB Line Protocol|InfluxDB]]
-[[JSON]]
+[[CSV]]  
+[[InfluxDB Line Protocol|InfluxDB]]  
+[[JSON]]  
