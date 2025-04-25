@@ -29,7 +29,7 @@ Push arbitrary JSON to Zabbix
 ```
 ### Sample Profile
 ```php
-$PROFILE['moon'] = array (
+$JSONPROFILE['moon'] = array (
     'hostKey': 'hostname',
     'skipKey': array('lunartime', 'collectors'),
     'timeKey': 'lunartime',
